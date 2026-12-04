@@ -162,3 +162,13 @@ Prototype firmware and dashboard are present. The PlatformIO configuration selec
 ## License
 
 No license has been selected or included. Ask the project owner to choose a license before public distribution; without a license, standard copyright restrictions apply.
+
+## Team Members
+
+This project was developed collaboratively by:
+
+- Samridhi Gaidhane – Project development and integration
+- Aditi Sharma – Hardware connections and circuit design
+- Astha Pal – Testing and documentation
+
+We worked together on the design, implementation, and testing of the Coal Mine Safety Alerting and Monitoring System.
