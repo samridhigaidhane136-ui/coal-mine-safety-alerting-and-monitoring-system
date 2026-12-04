@@ -116,6 +116,7 @@ The firmware also contains a router/client mode, but it is not selected by the c
 ```text
 .
 ├── .gitignore
+├── Circuit_Diagram.png
 ├── README.md
 ├── platformio.ini
 ├── docs/
