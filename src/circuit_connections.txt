@@ -1,0 +1,19 @@
+ESP32-S3 N16R8	USB	--> USB to PC / USB power	Project controller; GPIO assignments below
+MQ-5 gas sensor	VCC	--> 5V / VBUS	As previously listed
+MQ-5 gas sensor	GND	--> GND	Common ground
+MQ-5 gas sensor	AO	--> GPIO 4	Through 1 kΩ + 2 kΩ voltage divider; analog reading
+MQ-5 gas sensor	DO	--> GPIO 5	Through 1 kΩ + 2 kΩ voltage divider; digital gas alert input
+HC-SR04 ultrasonic	 VCC	--> 5V / VBUS	As previously listed
+HC-SR04 ultrasonic	 GND	--> GND	Common ground
+HC-SR04 ultrasonic	 TRIG	--> GPIO 10	Trigger output
+HC-SR04 ultrasonic	 ECHO	--> GPIO 11	Through 1 kΩ + 2 kΩ voltage divider
+DHT11	VCC	--> 3.3V	Supply; check your particular module's rated voltage
+DHT11	GND	--> GND	Common ground
+DHT11	DATA	--> GPIO 7	Data signal; no pin change
+SSD1306 OLED (I²C)	VCC	--> 3.3V	OLED supply
+SSD1306 OLED (I²C)	GND	--> GND	Common ground
+SSD1306 OLED (I²C)	SDA	--> GPIO 8	I²C SDA
+SSD1306 OLED (I²C)	SCL	--> GPIO 9	I²C SCL
+Active-low buzzer module	VCC	--> Module supply as previously wired	Keep existing supply; do not change
+Active-low buzzer module	GND	--> GND	Common ground
+Active-low buzzer module	I/O / SIG	--> GPIO 12	Active LOW: LOW = buzzer ON; HIGH = OFF

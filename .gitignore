@@ -1,0 +1,45 @@
+# PlatformIO and build output
+.pio/
+build/
+cmake-build-*/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+
+# Local editor and temporary files
+.vscode/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Local credentials and private key material
+.env
+.env.*
+!.env.example
+**/secrets.h
+**/credentials.h
+*.pem
+*.key
+*id_rsa*
+
+# Not part of the PlatformIO firmware target
+/CMakeLists.txt
+/src/CMakeLists.txt
+/sdkconfig.esp32-s3-devkitc-1
+/src/main.c
+/src/main1.cpp
+/src/universfield-digital-alarm-clock-151920.mp3
+/include/README
+/lib/README
+/test/README
+
+# The remaining diagram files are empty. Remove these rules after replacing them with valid images.
+/Circuit_Diagram.svg
+/src/circuit_diagram.png
